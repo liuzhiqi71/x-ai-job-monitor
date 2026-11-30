@@ -1,8 +1,24 @@
 # Latest AI Job Leads From X
 
-*Generated at: 2026-11-23 06:45 UTC*
+*Generated at: 2026-11-30 07:17 UTC*
 
-*Total leads: 43*
+*Total leads: 44*
+
+## GeWu
+
+- Query: `chinese-ai-hiring`
+- Posted at: `2026-11-30T03:16:36.000Z`
+- Tweet: [2127240351056568806](https://x.com/gegewu203/status/2127240351056568806)
+- External URL: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+- External title: N/A
+- Text: 全球 AI 早报｜11 月 30 日（北京时间）
+
+1、OpenAI 反诉苹果（11/28）
+OpenAI 指控苹果向供应商施压并限制人才流动。
+来源：https://t.co/ciwiyLfjIj
+
+2、韩国公布现代汽车 AI 算力项目融资（11/29）
+韩国国家增长基金将提供约 2.2 万亿韩元，用于在新万金数据中心安装和运营 GPU。
 
 ## Ave.ai
 
