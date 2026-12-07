@@ -1,6 +1,6 @@
 # Latest AI Job Leads From X
 
-*Generated at: 2026-11-30 07:17 UTC*
+*Generated at: 2026-12-07 07:14 UTC*
 
 *Total leads: 44*
 
